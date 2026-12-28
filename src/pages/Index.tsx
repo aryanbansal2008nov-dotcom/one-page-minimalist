@@ -3,8 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import heroBackground from "@/assets/hero-background.png";
-import heroLoop from "@/assets/hero-loop.mp4";
+import heroBackground from "@/assets/hero-riyadh-air-787.jpg";
 import AnimatedStat from "@/components/AnimatedStat";
 const Index = () => {
   const stats = [{
@@ -40,20 +39,7 @@ const Index = () => {
   return <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative text-primary-foreground overflow-hidden">
-        <div className="hero-parallax-media absolute inset-0 bg-cover bg-center" data-parallax="true" style={{ backgroundImage: `url(${heroBackground})` }}>
-          <video
-            className="h-full w-full object-cover motion-reduce:hidden"
-            src={heroLoop}
-            poster={heroBackground}
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            aria-hidden="true"
-            tabIndex={-1}
-          />
-        </div>
+        <div className="hero-parallax-media absolute inset-0 bg-cover bg-center" data-parallax="true" style={{ backgroundImage: `url(${heroBackground})` }}></div>
         <div className="hero-image-overlay absolute inset-0" aria-hidden="true"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="text-center animate-fade-in">

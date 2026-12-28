@@ -2,7 +2,7 @@ import { Plane, Users, MapPin } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import boeing787Asset from "@/assets/boeing-787-riyadh-air.jpg";
-import airbusA321Image from "@/assets/a321neo-wip.png";
+import airbusA321Image from "@/assets/a321neo-generic.jpg";
 import AnimatedStat from "@/components/AnimatedStat";
 const Fleet = () => {
   const aircraft = [{
