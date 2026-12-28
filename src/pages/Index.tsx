@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import heroBackground from "@/assets/hero-background.png";
-import heroLoop from "@/assets/hero-loop.mp4.asset.json";
+import heroLoop from "@/assets/hero-loop.mp4";
 import AnimatedStat from "@/components/AnimatedStat";
 const Index = () => {
   const stats = [{
@@ -43,7 +43,7 @@ const Index = () => {
         <div className="hero-parallax-media absolute inset-0 bg-cover bg-center" data-parallax="true" style={{ backgroundImage: `url(${heroBackground})` }}>
           <video
             className="h-full w-full object-cover motion-reduce:hidden"
-            src={heroLoop.url}
+            src={heroLoop}
             poster={heroBackground}
             autoPlay
             loop

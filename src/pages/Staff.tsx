@@ -1,13 +1,13 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import aryanCard from "@/assets/staff-aryan.png.asset.json";
-import nekozukiCard from "@/assets/staff-nekozuki.png.asset.json";
-import lovermaxCard from "@/assets/staff-lovermax.png.asset.json";
-import alabnanhsirkCard from "@/assets/staff-alabnanhsirk.png.asset.json";
-import streetBullerCard from "@/assets/staff-streetbuller.png.asset.json";
-import devalCard from "@/assets/staff-deval.png.asset.json";
-import albertCard from "@/assets/staff-albert.png.asset.json";
-import gummyChewyCard from "@/assets/staff-gummychewy.png.asset.json";
+import aryanCard from "@/assets/staff-aryan.png";
+import nekozukiCard from "@/assets/staff-nekozuki.png";
+import lovermaxCard from "@/assets/staff-lovermax.png";
+import alabnanhsirkCard from "@/assets/staff-alabnanhsirk.png";
+import streetBullerCard from "@/assets/staff-streetbuller.png";
+import devalCard from "@/assets/staff-deval.png";
+import albertCard from "@/assets/staff-albert.png";
+import gummyChewyCard from "@/assets/staff-gummychewy.png";
 
 const ifcLink = (username: string) => `https://community.infiniteflight.com/u/${username}/summary`;
 
@@ -17,56 +17,56 @@ const staff = [
     ifc: "Aryan_Bansal1",
     role: "Chief Executive Officer",
     description: "Leads Riyadh Air Virtual, sets its direction and takes responsibility for how the VA runs.",
-    image: aryanCard.url,
+    image: aryanCard,
   },
   {
     name: "Nekozuki",
     ifc: "Nekozuki_2853",
     role: "Chief Operating Officer",
     description: "Oversees the day-to-day running of the VA and keeps every operation on track.",
-    image: nekozukiCard.url,
+    image: nekozukiCard,
   },
   {
     name: "Lovermax",
     ifc: "Lovermax",
     role: "Chief of Human Resources",
     description: "Looks after our pilots and staff, from their first day onboard to life in the community.",
-    image: lovermaxCard.url,
+    image: lovermaxCard,
   },
   {
     name: "alabnanhsirk",
     ifc: "alabnanhsirk",
     role: "Chief of Flight Operations",
     description: "Manages our routes, schedules and flying standards so every flight feels realistic.",
-    image: alabnanhsirkCard.url,
+    image: alabnanhsirkCard,
   },
   {
     name: "StreetBuller",
     ifc: "StreetBuller",
     role: "Chief Marketing Officer",
     description: "Grows the VA's presence and shares our story with the Infinite Flight community.",
-    image: streetBullerCard.url,
+    image: streetBullerCard,
   },
   {
     name: "Deval Surana",
     ifc: "Deval_Surana",
     role: "Chief Executive Advisor",
     description: "Advises the executive team on strategy and helps the VA expand.",
-    image: devalCard.url,
+    image: devalCard,
   },
   {
     name: "Albert",
     ifc: "Yuyuiuy",
     role: "Recruiter",
     description: "Welcomes new applicants and guides them through joining the VA.",
-    image: albertCard.url,
+    image: albertCard,
   },
   {
     name: "GummyChewy",
     ifc: "GummyChewy",
     role: "Social Media Manager",
     description: "Runs our social media channels and keeps the community up to date with the VA's latest news.",
-    image: gummyChewyCard.url,
+    image: gummyChewyCard,
   },
 ];
 

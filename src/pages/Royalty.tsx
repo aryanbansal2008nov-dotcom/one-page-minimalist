@@ -1,10 +1,10 @@
 import { Crown, CheckCircle } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import rank6 from "@/assets/sfeer-elite-falcon.png.asset.json";
-import rank7 from "@/assets/sfeer-elite-silver.png.asset.json";
-import rank8 from "@/assets/sfeer-elite-gold.png.asset.json";
-import rank9 from "@/assets/sfeer-elite-platinum.png.asset.json";
-import rank10 from "@/assets/sfeer-elite-goat.png.asset.json";
+import rank6 from "@/assets/sfeer-elite-falcon.png";
+import rank7 from "@/assets/sfeer-elite-silver.png";
+import rank8 from "@/assets/sfeer-elite-gold.png";
+import rank9 from "@/assets/sfeer-elite-platinum.png";
+import rank10 from "@/assets/sfeer-elite-goat.png";
 
 const Royalty = () => {
   const royalRanks = [
@@ -17,7 +17,7 @@ const Royalty = () => {
         "Can add 1 route of their choice (can only be flown by royalty)",
         "One 1.5x Multiplier flight every month"
       ],
-      image: rank6.url
+      image: rank6
     },
     {
       title: "Sfeer Elite Silver",
@@ -28,7 +28,7 @@ const Royalty = () => {
         "Priority PB at events",
         "Can request a custom event every 4 months"
       ],
-      image: rank7.url
+      image: rank7
     },
     {
       title: "Sfeer Elite Gold",
@@ -39,7 +39,7 @@ const Royalty = () => {
         "Inducted into Riyadh Board of Decisions",
         "Can add another route to Royalty database"
       ],
-      image: rank8.url
+      image: rank8
     },
     {
       title: "Sfeer Elite Platinum",
@@ -50,7 +50,7 @@ const Royalty = () => {
         "Can fly private jets on any route across database",
         "Can choose a ROTW every second week"
       ],
-      image: rank9.url
+      image: rank9
     },
     {
       title: "Sfeer Elite Goat",
@@ -61,7 +61,7 @@ const Royalty = () => {
         "Five 1.5x flights every month",
         "Can add 2 additional routes to royalty database, can choose a ROTW every week"
       ],
-      image: rank10.url
+      image: rank10
     }
   ];
 

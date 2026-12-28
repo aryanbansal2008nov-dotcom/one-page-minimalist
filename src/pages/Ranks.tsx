@@ -2,12 +2,12 @@ import { CheckCircle } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
-import rank1 from "@/assets/rank-card-cadet-pilot.png.asset.json";
-import rank2 from "@/assets/rank-card-junior-first-officer.png.asset.json";
-import rank3 from "@/assets/rank-card-first-officer.png.asset.json";
-import rank4 from "@/assets/rank-card-senior-first-officer.png.asset.json";
-import rank5 from "@/assets/rank-card-captain.png.asset.json";
-import rank6 from "@/assets/sfeer-elite-falcon.png.asset.json";
+import rank1 from "@/assets/rank-card-cadet-pilot.png";
+import rank2 from "@/assets/rank-card-junior-first-officer.png";
+import rank3 from "@/assets/rank-card-first-officer.png";
+import rank4 from "@/assets/rank-card-senior-first-officer.png";
+import rank5 from "@/assets/rank-card-captain.png";
+import rank6 from "@/assets/sfeer-elite-falcon.png";
 
 // Brand colours of our codeshare partners, used when their names appear in text.
 const airlineColours: Record<string, string> = {
@@ -53,37 +53,37 @@ const Ranks = () => {
       title: "Cadet Pilot",
       hours: "0-20 hours",
       benefits: ["Unlocks Boeing 787-9", "Can fly flights within 4 hours", "Unlocks ROTW below 4 hours", "Events Unlocked"],
-      image: rank1.url
+      image: rank1
     },
     {
       title: "Junior First Officer",
       hours: "20-50 hours",
       benefits: ["Unlocks Air China, Air Europa and China Eastern Airlines codeshares", "Can fly flights within 6 hours", "Unlocks all ROTW"],
-      image: rank2.url
+      image: rank2
     },
     {
       title: "First Officer",
       hours: "50-125 hours",
       benefits: ["Unlocks flights within 9 hours", "Unlocks Egyptair, Turkish Airlines and Virgin Atlantic codeshares"],
-      image: rank3.url
+      image: rank3
     },
     {
       title: "Senior First Officer",
       hours: "125-225 hours",
       benefits: ["Unlocks all flights within 12 hours", "Unlocks Saudia, ANA and Air India codeshares", "Unlocks A380 codeshare routes", "Unlocks cargo codeshares"],
-      image: rank4.url
+      image: rank4
     },
     {
       title: "Captain",
       hours: "225-400 hours",
       benefits: ["Unlocks Delta, Air France-KLM and Singapore Airlines codeshares", "Unlocks all flights with no hour restrictions", "Can fly all aircrafts across fleets"],
-      image: rank5.url
+      image: rank5
     },
     {
       title: "Sfeer Elite Falcon",
       hours: "400+ hours",
       benefits: ["Unlocks Sfeer Royalty"],
-      image: rank6.url,
+      image: rank6,
       hasRoyaltyButton: true
     }
   ];
