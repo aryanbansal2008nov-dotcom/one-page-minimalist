@@ -4,6 +4,8 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import heroBackground from "@/assets/hero-riyadh-air-787.jpg";
+import heroCloudsFar from "@/assets/hero-clouds-far.jpg";
+import heroCloudsNear from "@/assets/hero-clouds-near.jpg";
 import AnimatedStat from "@/components/AnimatedStat";
 const Index = () => {
   const stats = [{
@@ -39,7 +41,17 @@ const Index = () => {
   return <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative text-primary-foreground overflow-hidden">
-        <div className="hero-parallax-media absolute inset-0 bg-cover bg-center" data-parallax="true" style={{ backgroundImage: `url(${heroBackground})` }}></div>
+        <div className="hero-parallax-media absolute inset-0" data-parallax="true" aria-hidden="true">
+          <div className="hero-cover">
+            <img src={heroBackground} alt="" className="block h-full w-full" />
+            <div className="hero-clouds hero-clouds-far">
+              <div style={{ backgroundImage: `url(${heroCloudsFar})` }} />
+            </div>
+            <div className="hero-clouds hero-clouds-near">
+              <div style={{ backgroundImage: `url(${heroCloudsNear})` }} />
+            </div>
+          </div>
+        </div>
         <div className="hero-image-overlay absolute inset-0" aria-hidden="true"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="text-center animate-fade-in">

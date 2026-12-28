@@ -251,6 +251,64 @@ All colors MUST be HSL.
     will-change: transform;
   }
 
+  .hero-parallax-media {
+    container-type: size;
+    overflow: hidden;
+  }
+
+  /* 16:9 box that always covers the hero, so the cloud layers line up with the photo */
+  .hero-cover {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100cqw, 177.78cqh);
+    aspect-ratio: 16 / 9;
+    transform: translate(-50%, -50%);
+  }
+
+  .hero-clouds {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 45%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 45%);
+  }
+
+  .hero-clouds > div {
+    width: 400%;
+    height: 100%;
+    background-repeat: repeat-x;
+    background-size: 50% 100%;
+    animation: hero-cloud-drift 140s linear infinite;
+    will-change: transform;
+  }
+
+  .hero-clouds-far {
+    height: 29.63%;
+  }
+
+  .hero-clouds-near {
+    height: 14.81%;
+  }
+
+  .hero-clouds-near > div {
+    animation-duration: 80s;
+  }
+
+  @keyframes hero-cloud-drift {
+    from { transform: translate3d(-50%, 0, 0); }
+    to { transform: translate3d(0, 0, 0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-clouds > div {
+      animation: none;
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
   .hero-image-overlay {
     background: linear-gradient(180deg, hsl(var(--primary) / 0.5), hsl(var(--primary) / 0.36) 58%, hsl(var(--primary) / 0.48));
   }
